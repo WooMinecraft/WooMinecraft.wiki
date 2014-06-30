@@ -14,11 +14,21 @@ Node Name  | Description
 `woo.*`  | Allows all current and future permissions
 `woo.admin` | Allows key generation/change (Admin only)
 
+### Commands
+`/woo register` - Generates or displays current key from config file, see below.
+`/woo reload` - Reloads current configuration. _(may be broken at the moment)_
+
 ## Bukkit Config
 
-```PlugishTest:
+```
+WooMinecraft:
   web:
     time_delay: 1500
     url: http://agedcraft.net/
-    key: tph164sac6mrm5j6606euilngf
-  debug: true```
+    key: tph164*************euilngf
+```
+
+### Config Options
+* **key:** Randomly generated when you run /woo register.  This is used in the WordPress installation.
+* **url:** A URL to your WordPress installation.
+* **time_delay:** The amount of seconds between web checks, 1500 is recommended.
