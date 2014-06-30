@@ -15,8 +15,8 @@ Node Name  | Description
 `woo.admin` | Allows key generation/change (Admin only)
 
 ### Commands
-`/woo register` - Generates or displays current key from config file, see below.
-`/woo reload` - Reloads current configuration. _(may be broken at the moment)_
+* `/woo register` - Generates or displays current key from config file, see below.
+* `/woo reload` - Reloads current configuration. _(may be broken at the moment)_
 
 ## Bukkit Config
 
