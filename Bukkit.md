@@ -10,5 +10,5 @@
 # Bukkit Permissions
 Node Name  | Description
 ---------- | -----------
-woo.*  | Allows all current and future permissions
-woo.admin | Allows key generation/change (Admin only)
+`woo.*`  | Allows all current and future permissions
+`woo.admin` | Allows key generation/change (Admin only)
