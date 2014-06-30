@@ -16,10 +16,9 @@ Node Name  | Description
 
 ## Bukkit Config
 
->PlugishTest:
->  web:
->    time_delay: 1500
->    url: http://agedcraft.net/
->    key: tph164sac6mrm5j6606euilngf
->  debug: true
-
+`PlugishTest:
+  web:
+    time_delay: 1500
+    url: http://agedcraft.net/
+    key: tph164sac6mrm5j6606euilngf
+  debug: true`
