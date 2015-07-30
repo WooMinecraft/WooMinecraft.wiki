@@ -3,7 +3,7 @@
 > Currently the java src is compiled old-school style, ie... no `pom.xml`  So therefore to compile the source you will have to download the proper server.jar file according to which build you wish to compile and then reference it via your IDE.
 
 1. Make sure you're using the proper Minecraft version for your build.
-1. Compile the source code into jar format
+1. Download the WooMinecraft.jar File (Coming Soon)
 1. Upload .jar file into your Minecraft server in the plugins directory.
 1. Restart/start your server.
 
@@ -17,6 +17,7 @@ Node Name  | Description
 ### Commands
 * `/woo register` - Generates or displays current key from config file, see below.
 * `/woo reload` - Reloads current configuration. _(may be broken at the moment)_
+* `/woo check` - Checks for Recent Purchases.
 
 ## Bukkit Config
 
