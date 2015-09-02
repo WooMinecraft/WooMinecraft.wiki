@@ -24,9 +24,10 @@ WooMinecraft:
   web:
     time_delay: 1500
     url: http://agedcraft.net/
-    key: tph164*************euilngf
+    key: tph164*******************euilngf
 ```
 
+``` The Key will usually have 32 characters if not all the time :) ```
 ### Config Options
 * **key:** Randomly generated when you run /woo register.  This is used in the WordPress installation.
 * **url:** A URL to your WordPress installation.
