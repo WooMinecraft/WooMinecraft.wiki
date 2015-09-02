@@ -20,6 +20,8 @@ Node Name  | Description
 ## Bukkit Config
 
 ```
+Messages:
+  file: english
 WooMinecraft:
   web:
     time_delay: 1500
@@ -29,6 +31,9 @@ WooMinecraft:
 
 ``` The Key will usually have 32 characters if not all the time :) ```
 ### Config Options
+* **file:** Woo Minecraft is becoming translatable and so you just put what language file your using :) 
 * **key:** Randomly generated when you run /woo register.  This is used in the WordPress installation.
 * **url:** A URL to your WordPress installation.
 * **time_delay:** The amount of seconds between web checks, 1500 is recommended.
+
+``` Language Files can be downloaded here: **Coming Soon** ```
