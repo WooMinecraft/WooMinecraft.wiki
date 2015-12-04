@@ -27,6 +27,7 @@ WooMinecraft:
     time_delay: 1500
     url: http://agedcraft.net/
     key: tph164*******************euilngf
+isFirstLoad: true <--- Don't change this! The plugin will do it for you.
 ```
 
 ``` The Key will usually have 32 characters if not all the time :) ```
