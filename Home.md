@@ -1,11 +1,11 @@
-#WooMinecraft Wiki
-
 Welcome to the WooMinecraft wiki!
 
-##Support
-Installation Guide (Coming Soon)
+##Setup
+* Installation Guide (Coming Soon)
 
 ##Downloads
-[Latest Stable Release](https://github.com/WooMinecraft/WooMinecraft/releases/latest)
+* [Latest Stable Release](https://github.com/WooMinecraft/WooMinecraft/releases/latest)
+* [All Releases](https://github.com/WooMinecraft/WooMinecraft/releases)
 
-[All Releases](https://github.com/WooMinecraft/WooMinecraft/releases)
+##Support
+* [Issue Tracker](https://github.com/WooMinecraft/WooMinecraft/issues)
