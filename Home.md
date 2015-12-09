@@ -2,6 +2,7 @@ Welcome to the WooMinecraft wiki!
 
 ##Setup
 * [Server Plugin Installation & Configuration](https://github.com/WooMinecraft/WooMinecraft/wiki/Server-Plugin-Installation)
+* [WordPress Side Installation](https://github.com/WooMinecraft/WooMinecraft/wiki/Setting-up-the-wordpress-side) 
 
 ##Downloads
 * [Latest Stable Release](https://github.com/WooMinecraft/WooMinecraft/releases/latest)
