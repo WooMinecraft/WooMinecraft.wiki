@@ -9,3 +9,8 @@ Welcome to the WooMinecraft wiki!
 
 ##Support
 * [Issue Tracker](https://github.com/WooMinecraft/WooMinecraft/issues)
+
+##Contribute
+* [Note for contributors](https://github.com/WooMinecraft/WooMinecraft#please-contribute)
+* [Contribution Guidelines](https://github.com/WooMinecraft/WooMinecraft/blob/master/CONTRIBUTING.md)
+* [Contributor List](https://github.com/WooMinecraft/WooMinecraft/blob/master/CONTRIBUTORS.md)
