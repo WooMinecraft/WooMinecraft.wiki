@@ -1,4 +1,4 @@
-## Bukkit Installation
+## Installation
 
 1. Make sure you're using the proper Minecraft version for your build.
 1. Download the WooMinecraft.jar File (Coming Soon)
@@ -17,7 +17,7 @@ Node Name  | Description
 * `/woo reload` - Reloads current configuration. _(may be broken at the moment)_
 * `/woo check` - Checks for Recent Purchases.
 
-## Bukkit Config
+## Plugin Config
 
 ```
 Messages:
