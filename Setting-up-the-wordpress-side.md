@@ -1,4 +1,3 @@
-Page still in progress, don't have time to finish it now.
 
 ##Requirements
 **If you don't know how to install the requirements please google it. There are enough tutorials explaining how to install WordPress and WooCommerce**
@@ -6,3 +5,10 @@ Page still in progress, don't have time to finish it now.
 * WooCommerce plugin running on your website
 
 ##WooMinecraft Installation
+1. Download the latest release ([Stable](https://github.com/WooMinecraft/woominecraft-wp/releases/latest)|[All](https://github.com/WooMinecraft/woominecraft-wp/releases))
+1. You can install it by unpacking it **or** you can go to plugins --> add new --> upload and then upload the whole zip file.
+1. Go to settings --> Woo Minecraft
+![](http://i.imgur.com/UDcSkJO.png)
+1. Fill in the box the key that you get when you use /woo key ingame
+![](http://i.imgur.com/ytFqzkj.png)
+1. You're done now, ime to add new items to your store!
