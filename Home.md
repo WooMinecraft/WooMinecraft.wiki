@@ -1,7 +1,7 @@
 Welcome to the WooMinecraft wiki!
 
 ##Setup
-* Installation Guide (Coming Soon)
+* [Server Plugin Installation & Configuration](https://github.com/WooMinecraft/WooMinecraft/wiki/Server-Plugin-Installation)
 
 ##Downloads
 * [Latest Stable Release](https://github.com/WooMinecraft/WooMinecraft/releases/latest)
