@@ -38,3 +38,5 @@ WooMinecraft:
 * **time_delay:** The amount of seconds between web checks, 1500 is recommended.
 
 ``` Language Files can be downloaded here: **Coming Soon** ```
+
+##[Next: Setting up the WordPress side](https://github.com/WooMinecraft/WooMinecraft/wiki/Step-2:-Setting-up-the-wordpress-side)
