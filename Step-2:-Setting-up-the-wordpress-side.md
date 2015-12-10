@@ -12,3 +12,5 @@
 1. Fill in the box the key that you get when you use /woo key ingame
 ![](http://i.imgur.com/ytFqzkj.png)
 1. You're done now, time to add new items to your store!
+
+##[Next: Create A Package](https://github.com/WooMinecraft/WooMinecraft/wiki/Step-3:-Creating-A-Package)
