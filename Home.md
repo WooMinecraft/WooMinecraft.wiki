@@ -18,4 +18,4 @@ Welcome to the WooMinecraft wiki!
 * [Contributor List](https://github.com/WooMinecraft/WooMinecraft/blob/master/CONTRIBUTORS.md)
 
 ##Package Organization Guide
-Server Plugin: ([Click here](https://github.com/WooMinecraft/WooMinecraft/wiki/Organization
+Server Plugin: https://github.com/WooMinecraft/WooMinecraft/wiki/Organization
