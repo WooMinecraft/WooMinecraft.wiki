@@ -37,6 +37,6 @@ key: ''
 * **url:** A URL to your WordPress installation. If you installed WordPress in a subdirectory, it should point there.
 * **time_delay:** The amount of seconds between web checks, 1500 is recommended.
 
-Language Files can be downloaded here: **[here](https://github.com/WooMinecraft/WooMinecraft-Languages/tree/master/Languages)** 
+Language Files can be downloaded here: **[https://github.com/WooMinecraft/WooMinecraft-Languages/tree/master/Languages](https://github.com/WooMinecraft/WooMinecraft-Languages/tree/master/Languages)** 
 
 ##[Next: Setting up the WordPress side](https://github.com/WooMinecraft/WooMinecraft/wiki/Step-2:-Setting-up-the-wordpress-side)
