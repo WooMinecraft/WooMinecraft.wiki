@@ -30,13 +30,16 @@ url: http://playground.dev
 key: ''
 ```
 
-``` The Key will usually have 32 characters if not all the time :) ```
-### Config Options
-* **Lang:** Set this to the desired language file you wish to load. See below where you can find the language files 
-* **key:** Randomly generated when you run /woo register.  This is used in the WordPress installation. Don't give this key to anyone and don't change it by yourself!
-* **url:** A URL to your WordPress installation. If you installed WordPress in a subdirectory, it should point there.
-* **time_delay:** The amount of seconds between web checks, 1500 is recommended.
+### Explanation
+* **Lang:** Set this to the desired language file you wish to load. See below the list of available languages. 
+* **Key:** Randomly generated when you run /woo register.  This is used in the WordPress installation. Don't give this key to anyone and don't change it by yourself! The Key will usually have 32 characters if not all the time :)
+* **Url:** A URL to your WordPress installation. If you installed WordPress in a subdirectory, it should point there.
+* **Time_delay:** The amount of seconds between web checks, 1500 is recommended.
 
-Language Files can be downloaded here: **[https://github.com/WooMinecraft/WooMinecraft-Languages/tree/master/Languages](https://github.com/WooMinecraft/WooMinecraft-Languages/tree/master/Languages)** 
+You can select a language from this list:
+* **en** (English)
+* **nl** (Dutch/Nederlands)
+* **es** (Spanish/Español)
+* **de** (German/Deutsch)
 
 ##[Next: Setting up the WordPress side](https://github.com/WooMinecraft/WooMinecraft/wiki/Step-2:-Setting-up-the-wordpress-side)
