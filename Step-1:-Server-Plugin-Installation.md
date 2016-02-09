@@ -6,7 +6,7 @@
 1. Restart/start your server.
 1. Use /woo register to generate the key
 
-## Bukkit Permissions
+## Permissions
 
 Node Name  | Description
 ---------- | -----------
