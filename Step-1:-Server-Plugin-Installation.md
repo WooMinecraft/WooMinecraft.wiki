@@ -20,14 +20,16 @@ Node Name  | Description
 
 ## Plugin Config
 
+**Ensure any strings such as the URL or lang setting are encased in quotes, on some servers this is required, but there's no way of telling.**
+
 ```
-lang: en
+lang: "en"
 
 update_interval: 1500
 
-url: http://playground.dev
+url: "http://playground.dev"
 
-key: ''
+key: ""
 ```
 
 ### Explanation
