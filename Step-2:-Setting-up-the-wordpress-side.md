@@ -1,8 +1,10 @@
 
 ##Requirements
-**If you don't know how to install the requirements please google it. There are enough tutorials explaining how to install WordPress and WooCommerce**
+
 * A WordPress website
 * WooCommerce plugin running on your website
+
+> If you don't know how to install the requirements please google it. There are enough tutorials explaining how to install WordPress and WooCommerce
 
 ##WooMinecraft Installation
 1. Download the latest release ([Stable](https://github.com/WooMinecraft/woominecraft-wp/releases/latest)|[All](https://github.com/WooMinecraft/woominecraft-wp/releases))
