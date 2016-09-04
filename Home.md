@@ -13,7 +13,6 @@ Welcome to the WooMinecraft wiki!
 * [Issue Tracker](https://github.com/WooMinecraft/WooMinecraft/issues)
 
 ##Contribute
-* [Note for contributors](https://github.com/WooMinecraft/WooMinecraft#please-contribute)
 * [Contribution Guidelines](https://github.com/WooMinecraft/WooMinecraft/blob/master/CONTRIBUTING.md)
 * [Contributor List](https://github.com/WooMinecraft/WooMinecraft/graphs/contributors)
 
