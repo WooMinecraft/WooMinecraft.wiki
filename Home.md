@@ -9,6 +9,9 @@ Welcome to the WooMinecraft wiki!
 * Server Plugin ([Stable](https://github.com/WooMinecraft/WooMinecraft/releases/latest)|[All](https://github.com/WooMinecraft/WooMinecraft/releases))
 * WordPress Plugin ([Stable](https://github.com/WooMinecraft/woominecraft-wp/releases/latest)|[All](https://github.com/WooMinecraft/woominecraft-wp/releases))
 
+##Translation Guidelines
+* [Translating WooMinecraft](https://github.com/WooMinecraft/WooMinecraft/wiki/Translating-WooMinecraft)
+
 ##Support
 * [Issue Tracker](https://github.com/WooMinecraft/WooMinecraft/issues)
 
