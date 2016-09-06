@@ -16,6 +16,16 @@ Node Name  | Description
 ### Commands
 * `/woo check` - Checks the server for pending deliveries.
 
+## Quickstart
+
+>For those who don't want to read everything.
+
+1. Upload plugin to Minecraft Server
+1. Start server so the default config is generated.
+1. Shutdown server
+1. Edit the `key` and `url` config options to match your setup ( see below for explanation )
+1. Start Server
+
 ## Plugin Config
 
 **Ensure any strings such as the URL or lang setting are encased in quotes, on some servers this is required, but there's no way of telling.**
