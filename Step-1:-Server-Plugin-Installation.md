@@ -14,7 +14,7 @@ Node Name  | Description
 `woo.admin` | Allows key generation/change (Admin only)
 
 ### Commands
-* `/woo register` - Generates or displays current key from config file, see below.
+* `/woo check` - Checks the server for pending deliveries.
 
 ## Plugin Config
 
