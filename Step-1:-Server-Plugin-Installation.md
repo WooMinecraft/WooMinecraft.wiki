@@ -1,10 +1,12 @@
 ## Installation
 
-1. Make sure you're using the proper Minecraft version for your build.
-1. Download the [WooMinecraft.jar File](https://github.com/WooMinecraft/WooMinecraft/releases/latest)
-1. Upload .jar file into your Minecraft server in the plugins directory.
-1. Restart/start your server.
-1. Use /woo register to generate the key
+>For those who don't want to read everything.
+
+1. Upload plugin to Minecraft Server
+1. Start server so the default config is generated.
+1. Shutdown server
+1. Edit the `key` and `url` config options to match your setup ( see below for explanation )
+1. Start Server
 
 ## Permissions
 
@@ -15,16 +17,6 @@ Node Name  | Description
 
 ### Commands
 * `/woo check` - Checks the server for pending deliveries.
-
-## Quickstart
-
->For those who don't want to read everything.
-
-1. Upload plugin to Minecraft Server
-1. Start server so the default config is generated.
-1. Shutdown server
-1. Edit the `key` and `url` config options to match your setup ( see below for explanation )
-1. Start Server
 
 ## Plugin Config
 
