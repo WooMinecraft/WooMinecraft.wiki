@@ -47,7 +47,7 @@ debug: false
 
 ### Explanation
 * **Lang:** Set this to the desired language file you wish to load. See below the list of available languages. 
-* **Key:** Randomly generated when you run /woo register.  This is used in the WordPress installation. Don't give this key to anyone and don't change it by yourself! The Key will usually have 32 characters if not all the time :)
+* **Key:** This is used in the WordPress installation. Don't give this key to anyone!
 * **Url:** A URL to your WordPress installation. If you installed WordPress in a subdirectory, it should point there.
 * **Time_delay:** The amount of seconds between web checks, 1500 is recommended.
 
