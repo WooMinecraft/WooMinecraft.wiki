@@ -21,3 +21,16 @@ Welcome to the WooMinecraft wiki!
 
 ##Package Organization Guide
 * [Click here](https://github.com/WooMinecraft/WooMinecraft/wiki/Organization)
+
+## FAQs
+
+### org.json.JSONException: A JSONObject text must begin with '{' at 1 [character 2 line 1]
+This isn't common, but it has popped up on a few installs, so here's a few points to consider.
+
+* Set `debug: true` in your config, and provide the log in your ticket.
+* Ensure the URL in your config is set to the WordPress site url.
+* Make sure the URL you're using has zero redirects, _ie_ from a non `www` domain like `http://example.com` to a `www.example.com` domain.
+* Review your config, make sure it has [all the settings](https://github.com/WooMinecraft/WooMinecraft/wiki/Step-1:-Server-Plugin-Installation#plugin-config)
+
+### Do you support cracked accounts?
+Nope, I will **NEVER** support unpaid accounts.
