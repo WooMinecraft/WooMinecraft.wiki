@@ -38,7 +38,7 @@ This isn't common, but it has popped up on a few installs, so here's a few point
 * Review your config, make sure it has [all the settings](https://github.com/WooMinecraft/WooMinecraft/wiki/Step-1:-Server-Plugin-Installation#plugin-config)
 * If you're still getting this error consider setting the URL to your shop url, something like `http://example.com/shop`
 
-## Getting Support
+### Getting Support
 
 > OMFG This sucks, I need help now... fix your @$@#$@$
 
