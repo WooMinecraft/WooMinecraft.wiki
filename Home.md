@@ -1,5 +1,10 @@
 Welcome to the WooMinecraft wiki!
 
+## Donations
+I typically don't take donations, however, the misses and I are moving soon, so any donations will be used in it's fullest to our moving fund. And you will know that you helped support my coding habit :smile: 
+
+### https://www.paypal.me/JayWood
+
 ##Create The Store
 * [Step 1: Server Plugin Installation & Configuration](https://github.com/WooMinecraft/WooMinecraft/wiki/Step-1:-Server-Plugin-Installation)
 * [Step 2: WordPress Side Installation](https://github.com/WooMinecraft/WooMinecraft/wiki/Step-2:-Setting-up-the-wordpress-side)
@@ -29,8 +34,17 @@ This isn't common, but it has popped up on a few installs, so here's a few point
 
 * Set `debug: true` in your config, and provide the log in your ticket.
 * Ensure the URL in your config is set to the WordPress site url.
-* Make sure the URL you're using has zero redirects, _ie_ from a non `www` domain like `http://example.com` to a `www.example.com` domain.
+* Make sure the URL you're using has **zero redirects**, _ie_ from a non `www` domain like `http://example.com` to a `www.example.com` domain.
 * Review your config, make sure it has [all the settings](https://github.com/WooMinecraft/WooMinecraft/wiki/Step-1:-Server-Plugin-Installation#plugin-config)
+* If you're still getting this error consider setting the URL to your shop url, something like `http://example.com/shop`
+
+## Getting Support
+
+> OMFG This sucks, I need help now... fix your @$@#$@$
+
+I hear you, and I sympathize, understand that this project is fully open source and built of my own free will. I am a Husband and Father of 3 with a full time job as a web-developer. Support for this project is typically limited to the weekends.
+
+If you would like to support this project financially, the link is above. Reviews are always welcome on the [spigot resource page](https://www.spigotmc.org/resources/woominecraft-donation-plugin.25517/). Supporting this project, even if it's just a review, lets me know people are interested and gives me the drive to do more. After all, without support, we as developers, will never grow.
 
 ### Do you support cracked accounts?
 Nope, I will **NEVER** support unpaid accounts.
