@@ -1,3 +1,4 @@
+> This page will be out of date given the 1.1 release coming soon. The settings page will be located under `WooCommerce > Settings` at the bottom of the page.
 
 ##Requirements
 
