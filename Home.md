@@ -37,7 +37,7 @@ This isn't common, but it has popped up on a few installs, so here's a few point
 * Make sure the URL you're using has **zero redirects**, _ie_ from a non `www` domain like `http://example.com` to a `www.example.com` domain.
 * Review your config, make sure it has [all the settings](https://github.com/WooMinecraft/WooMinecraft/wiki/Step-1:-Server-Plugin-Installation#plugin-config)
 * If you're still getting this error consider setting the URL to your shop url, something like `http://example.com/shop`
-
+* If you are using Cloudflare follow Cloudflares documentation [here](https://support.cloudflare.com/hc/en-us/articles/200170006-Do-I-need-to-whitelist-my-server-IPs-)
 ### Getting Support
 
 > OMFG This sucks, I need help now... fix your @$@#$@$
