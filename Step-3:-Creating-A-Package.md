@@ -10,6 +10,6 @@ Now we've finished the installation we can add products to our store!
 
 1. Now under "Product Data" you'll see some tabs, select the General tab
 1. In the general tab you'll see "Minecraft WooCommerce" Click on the add command button.
-![](http://i.imgur.com/0rO8OtV.png)
+![](https://i.gyazo.com/44ed985f5ce29cc49750d19fcee324da.png)
 
 1. You now can enter your commands. You don't need to use a slash (**/**) before it.
