@@ -1,9 +1,8 @@
 Welcome to the WooMinecraft wiki!
 
 ## Donations
-I typically don't take donations, however, the misses and I are moving soon, so any donations will be used in it's fullest to our moving fund. And you will know that you helped support my coding habit :smile: 
-
-### https://www.paypal.me/JayWood
+Donations are always appreciated and tell me that someone actually cares.
+_https://www.paypal.me/JayWood_
 
 ## Create The Store
 * [Step 1: Server Plugin Installation & Configuration](https://github.com/WooMinecraft/WooMinecraft/wiki/Step-1:-Server-Plugin-Installation)
