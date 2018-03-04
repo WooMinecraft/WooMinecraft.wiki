@@ -1,6 +1,6 @@
 Now we've finished the installation we can add products to our store! 
 
-##Instructions
+## Instructions
 1. Open up your WordPress admin panel
 1. Go to Products --> Add new product
 ![](http://i.imgur.com/wT6nM06.png)
