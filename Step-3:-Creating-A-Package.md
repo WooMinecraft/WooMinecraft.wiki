@@ -6,6 +6,7 @@ Now we've finished the installation we can add products to our store!
 ![](http://i.imgur.com/wT6nM06.png)
 
 1. Add the general information (name description etc) and tick the "Virtual" box (it doesn't need to be shipped does it?) And remember to **tick the product as "Downloadable"**, or else the order won't process automatically.
+> Note, this may not be valid on the latest WC - test this for yourself.
 ![](http://i.imgur.com/Z5KOze7.png)
 
 1. Now under "Product Data" you'll see some tabs, select the General tab
