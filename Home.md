@@ -28,6 +28,9 @@ _https://www.paypal.me/JayWood_
 
 ## FAQs
 
+### Free web hosting
+Generally free web hosts do not allow for direct JSON or API feeds - for which WooMinecraft depends on to communicate between WooCommerce and your server.
+
 ### org.json.JSONException: A JSONObject text must begin with '{' at 1 [character 2 line 1]
 This isn't common, but it has popped up on a few installs, so here's a few points to consider.
 
