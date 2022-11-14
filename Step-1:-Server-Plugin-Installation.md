@@ -57,4 +57,9 @@ You can select a language from this list:
 * **es** (Spanish/Español)
 * **de** (German/Deutsch)
 
+## Common Issues
+### 301 moved permanently
+this means that your website is redirecting this url, for example redirecting http to https.
+use **https**://example.com instead of **http**://example.com if your website has SSL!
+
 ##[Next: Setting up the WordPress side](https://github.com/WooMinecraft/WooMinecraft/wiki/Step-2:-Setting-up-the-wordpress-side)
