@@ -47,7 +47,7 @@ debug: false
 
 ### Explanation
 * **Lang:** Set this to the desired language file you wish to load. See below the list of available languages. 
-* **Key:** This is used in the WordPress installation. Don't give this key to anyone! [how to get a REST API key from WooCommerce](https://woocommerce.com/document/woocommerce-rest-api/)
+* **Key:** This is used in the WordPress installation. Don't give this key to anyone! ([how to get a REST API key from WooCommerce](https://woocommerce.com/document/woocommerce-rest-api/))
 * **Url:** A URL to your WordPress installation. If you installed WordPress in a subdirectory, it should point there.
 * **Time_delay:** The amount of seconds between web checks, 1500 is recommended.
 
